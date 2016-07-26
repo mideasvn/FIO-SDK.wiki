@@ -57,9 +57,7 @@ o	Để một người dùng để chat hoặc gọi điện thoại, bạn ph�
 
 Bạn phải đăng ký lắng nghe sự kiện kết nối và chức thực FioConnectListener, các phương thức chủ yếu: connected, disconnected, connect failed...
 ![](https://s31.postimg.org/96rhrdy9n/Screen_Shot_2016_07_26_at_2_58_49_PM.png)
-•	Step 3: 
-•	Step 4:
-•	Step 5:
+
 ### 3.4	Lớp FioUserListener
 FioUserListener phải được đăng ký ngay khi khởi tạo đối tượng FioClient. Nó sử dụng để lấy các thông tin cơ bản của người sử dụng ứng dụng, bao gồm: name, avatar... để hiển thị trên màn hình chat hoặc gọi điện.
 ![](https://s32.postimg.org/w4qivt9id/Screen_Shot_2016_07_26_at_2_59_35_PM.png)
