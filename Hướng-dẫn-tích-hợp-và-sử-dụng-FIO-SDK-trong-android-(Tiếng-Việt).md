@@ -36,6 +36,7 @@ https://developers.google.com/maps/documentation/android-api/signup
 ### 3.1	Khởi tạo dịch vụ với appId và publicKey đã đăng ký
 Sử dụng appId và publicKey đã được cấp ở “Phần 2” khi đăng ký ứng dụng trên website www.mideasvn.com để khởi tạo dịch vụ. Ví dụ:
 ![](https://s31.postimg.org/3xjlrhjzv/Screen_Shot_2016_07_26_at_2_54_20_PM.png)
+
 o	FIO SDK có một FioClient giao diện chính để tương tác với dịch vụ khác trong FIO. Bạn phải khởi tạo đối tượng FioClient (chỉ 1 lần duy nhất) trong hàm khởi tạo chính onCreate().
 ![](https://s31.postimg.org/51vadp2l7/Screen_Shot_2016_07_26_at_2_55_45_PM.png)
 
