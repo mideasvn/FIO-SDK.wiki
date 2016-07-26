@@ -51,6 +51,7 @@ o	Để một người dùng để chat hoặc gọi điện thoại, bạn ph�
 ![](https://s31.postimg.org/9zt2nd9az/Screen_Shot_2016_07_26_at_2_57_22_PM.png)
 
 •	Bước 1: Khởi tạo appID và public key (như mô tả tại mục 3.1)
+
 •	Bước 2: Khởi động kết nối với việc sử dụng phương thức fioClient.connect(String userId, String userCredentials)
 ![](https://s32.postimg.org/ti77b7e7p/Screen_Shot_2016_07_26_at_2_58_13_PM.png)
 
