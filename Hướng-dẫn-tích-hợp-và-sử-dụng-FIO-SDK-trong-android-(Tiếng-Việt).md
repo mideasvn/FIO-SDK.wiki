@@ -44,7 +44,7 @@ o	Để có thể lắng nghe và nhận các tin nhắn cũng như cuộc gọi
 ![](https://s32.postimg.org/lqxa9wm9x/Screen_Shot_2016_07_26_at_2_56_26_PM.png)
 
 ### 3.3	Kết nối và chứng thực
-o	In order to a user to chat or call, you must authenticate them first. Mideas will accept any unique String as a User ID (UIDs, email addresses, phone numbers, usernames, etc), which we call as FioUserId. So you can use any new or existing User Management system. The process is described in the following model:
+o	Để một người dùng để chat hoặc gọi điện thoại, bạn phải xác thực lần đầu tiên sử dụng. Mideas sẽ chấp nhận một chuỗi làm ID người dùng ( UID , địa chỉ email , số điện thoại , tên người dùng , vv), mà chúng ta gọi là FioUserId.
 
 •	Khởi đầu: Đăng ký tài khoản và nhận key chứng thực tại https://www.mideasvn.com/developers/signin
 ![](https://s31.postimg.org/9zt2nd9az/Screen_Shot_2016_07_26_at_2_57_22_PM.png)
