@@ -62,6 +62,7 @@ Bạn phải đăng ký lắng nghe sự kiện kết nối và chức thực Fi
 ### 3.4	Lớp FioUserListener
 FioUserListener phải được đăng ký ngay khi khởi tạo đối tượng FioClient. Nó sử dụng để lấy các thông tin cơ bản của người sử dụng ứng dụng, bao gồm: name, avatar... để hiển thị trên màn hình chat hoặc gọi điện.
 ![](https://s32.postimg.org/w4qivt9id/Screen_Shot_2016_07_26_at_2_59_35_PM.png)
+
 Trong hàm JSONArray getListFriend() có thể return null để lấy danh sách bạn bè từ server Mideas hoặc truyền vào danh sách bạn bè của bạn như trong ví dụ.
 ## 4.	API HỖ TRỢ NHÀ PHÁT TRIỂN
 ### 4.1	Chat với 1 user
